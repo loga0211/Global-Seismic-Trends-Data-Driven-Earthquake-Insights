@@ -4,7 +4,7 @@ username = "postgres"
 password = "jaan02"
 host = "localhost"
 port = "5432"
-database = "Earthquake"
+database = "earthquake_db"
 
 DATABASE_URL = (
 f"postgresql+psycopg2://{username}:{password}@{host}:{port}/{database}"
